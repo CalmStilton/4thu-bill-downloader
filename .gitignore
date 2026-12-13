@@ -2,3 +2,6 @@ data/
 logs/
 rclone.conf
 .env
+
+# Claude Code project notes: local only, never pushed
+CLAUDE.md
