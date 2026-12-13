@@ -5,3 +5,6 @@ rclone.conf
 
 # Claude Code project notes: local only, never pushed
 CLAUDE.md
+
+__pycache__/
+*.pyc
